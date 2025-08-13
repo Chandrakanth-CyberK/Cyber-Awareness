@@ -152,6 +152,3 @@ The project uses GitHub Actions for continuous integration and deployment:
 - Customizable training paths
 - Multi-language support
 
-## License
-
-MIT
