@@ -24,6 +24,7 @@
     }
   ],
   "env": {
-    "VITE_API_URL": "https://api-cyber-awareness.vercel.app/api"
+    "VITE_API_URL": "https://api-cyber-awareness.vercel.app",
+    "VITE_DETECTOR_URL": "https://detector-cyber-awareness.vercel.app"
   }
 }

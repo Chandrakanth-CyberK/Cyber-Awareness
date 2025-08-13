@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "main.py"
+    }
+  ],
+  "env": {
+    "PORT": "8001",
+    "API_URL": "https://api-cyber-awareness.vercel.app",
+    "FRONTEND_URL": "https://cyber-awareness.vercel.app"
+  }
+}
